@@ -277,7 +277,7 @@ const Panel: React.FC<{ t: number; at: number; y: number; h: number; on: boolean
 };
 
 // ---------- frame ----------
-const Frame: React.FC<{ t: number; preview: boolean }> = ({ t, preview }) => {
+const Frame: React.FC<{ t: number; preview: boolean; noCaps?: boolean }> = ({ t, preview, noCaps }) => {
   const z = camZ(t);
   const panelH = 480, PW = W - 100;
   const pA = Wd(4, "structure") - 0.1, pB = Wd(4, "moisture") - 0.1, pC = Wd(4, "nutrients") - 0.1;
@@ -366,7 +366,7 @@ const Frame: React.FC<{ t: number; preview: boolean }> = ({ t, preview }) => {
         <Leak t={t} at={T.forms[0]} />
         <Leak t={t} at={T.rain[0]} />
         <EndCard t={t} />
-        <Captions t={t} />
+        {!noCaps && <Captions t={t} />}
         <Watermark t={t} />
         <TextMark t={t} />
         {!preview && <Audio src={staticFile("v25/mix.wav")} />}
@@ -402,10 +402,10 @@ const Leak: React.FC<{ t: number; at: number }> = ({ t, at }) => {
   return <AbsoluteFill style={{ background: `radial-gradient(circle at 80% 20%, rgba(255,214,120,${0.55 * p}), rgba(255,180,60,0) 60%)`, mixBlendMode: "screen" }} />;
 };
 
-const V25Video: React.FC<{ times?: number[]; silent?: boolean }> = ({ times, silent }) => {
+const V25Video: React.FC<{ times?: number[]; silent?: boolean; noCaps?: boolean }> = ({ times, silent, noCaps }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  return <Frame t={times ? times[f] ?? 0 : f / fps} preview={!!times || !!silent} />;
+  return <Frame t={times ? times[f] ?? 0 : f / fps} preview={!!times || !!silent} noCaps={noCaps} />;
 };
 
 export const LOOK = [
@@ -418,6 +418,7 @@ export const V25: React.FC = () => (
   <>
     <Composition id="V25-Humic" component={V25Video} durationInFrames={Math.round(END * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="V25-Humic-Silent" component={V25Video} durationInFrames={Math.round(END * FPS)} fps={FPS} width={W} height={H} defaultProps={{ silent: true }} />
+    <Composition id="V25-Humic-FA-Silent" component={V25Video} durationInFrames={Math.round(END * FPS)} fps={FPS} width={W} height={H} defaultProps={{ silent: true, noCaps: true }} />
     <Composition id="V25-Humic-Look" component={V25Video} durationInFrames={LOOK.length} fps={FPS} width={W} height={H} defaultProps={{ times: LOOK }} />
   </>
 );
