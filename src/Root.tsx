@@ -29,6 +29,7 @@ import { V19 } from "./v19/Video";
 import { V21 } from "./v21/Video";
 import { V22 } from "./v22/Video";
 import { V24 } from "./v24/Video";
+import { V25 } from "./v25/Video";
 import { V26 } from "./v26/Video";
 import { FootageReelComps } from "./footage-starter/FootageReel";
 
@@ -77,6 +78,7 @@ export const RemotionRoot: React.FC = () => {
       <V21 />
       <V22 />
       <V24 />
+      <V25 />
       <V26 />
       {/* your videos: <Composition id="V01" component={Video01} durationInFrames={…} fps={30} width={1080} height={1920} /> */}
       <V01 />

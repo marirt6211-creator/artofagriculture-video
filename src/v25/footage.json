@@ -542,6 +542,148 @@
    },
    "credit": "Fertilizing the flowers near the window · Mixkit · Mixkit Free License",
    "shot": "s09"
+  },
+  "u_clip1": {
+   "file": "v25/footage/user/clip1.mp4",
+   "kind": "video",
+   "w": 1080,
+   "h": 1920,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source": "user",
+   "title": "user asset",
+   "licence": {
+    "code": "user",
+    "name": "own",
+    "verdict": "free",
+    "attr": false,
+    "sa": false
+   },
+   "dur": 8.0,
+   "fps": 30,
+   "audio": false
+  },
+  "u_clip2": {
+   "file": "v25/footage/user/clip2.mp4",
+   "kind": "video",
+   "w": 1080,
+   "h": 1920,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source": "user",
+   "title": "user asset",
+   "licence": {
+    "code": "user",
+    "name": "own",
+    "verdict": "free",
+    "attr": false,
+    "sa": false
+   },
+   "dur": 8.0,
+   "fps": 30,
+   "audio": false
+  },
+  "u_clip3": {
+   "file": "v25/footage/user/clip3.mp4",
+   "kind": "video",
+   "w": 1080,
+   "h": 1920,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source": "user",
+   "title": "user asset",
+   "licence": {
+    "code": "user",
+    "name": "own",
+    "verdict": "free",
+    "attr": false,
+    "sa": false
+   },
+   "dur": 6.0,
+   "fps": 30,
+   "audio": false
+  },
+  "u_nutr": {
+   "file": "v25/footage/user/tree-nutrients.jpg",
+   "kind": "image",
+   "w": 768,
+   "h": 1376,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source": "user",
+   "title": "user asset",
+   "licence": {
+    "code": "user",
+    "name": "own",
+    "verdict": "free",
+    "attr": false,
+    "sa": false
+   }
+  },
+  "u_flow": {
+   "file": "v25/footage/user/tree-flow.jpg",
+   "kind": "image",
+   "w": 768,
+   "h": 1376,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source": "user",
+   "title": "user asset",
+   "licence": {
+    "code": "user",
+    "name": "own",
+    "verdict": "free",
+    "attr": false,
+    "sa": false
+   }
+  },
+  "u_forms": {
+   "file": "v25/footage/user/three-forms.jpg",
+   "kind": "image",
+   "w": 941,
+   "h": 1672,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source": "user",
+   "title": "user asset",
+   "licence": {
+    "code": "user",
+    "name": "own",
+    "verdict": "free",
+    "attr": false,
+    "sa": false
+   }
+  },
+  "u_cover": {
+   "file": "v25/footage/user/cover.jpg",
+   "kind": "image",
+   "w": 941,
+   "h": 1672,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source": "user",
+   "title": "user asset",
+   "licence": {
+    "code": "user",
+    "name": "own",
+    "verdict": "free",
+    "attr": false,
+    "sa": false
+   }
   }
  },
  "shots": {

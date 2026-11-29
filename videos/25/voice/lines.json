@@ -1,0 +1,79 @@
+[
+ {
+  "n": 1,
+  "sp": "A",
+  "fa": "[curious] Have you ever wondered why some soils struggle to grow healthy plants, even when they receive enough water and fertilizer?",
+  "check": "Have you ever wondered why some soils struggle to grow healthy plants, even when they receive enough water and fertilizer?",
+  "gap": 0.35
+ },
+ {
+  "n": 2,
+  "sp": "A",
+  "fa": "[warm] One substance that can help improve soil conditions is humic acid.",
+  "check": "One substance that can help improve soil conditions is humic acid.",
+  "gap": 0.35
+ },
+ {
+  "n": 3,
+  "sp": "A",
+  "fa": "Humic acid is an organic substance formed through the long-term decomposition of plant and animal materials in the soil.",
+  "check": "Humic acid is an organic substance formed through the long-term decomposition of plant and animal materials in the soil.",
+  "gap": 0.3
+ },
+ {
+  "n": 4,
+  "sp": "A",
+  "fa": "It plays an important role in improving soil structure, helping the soil retain moisture, and making certain nutrients more available to plants.",
+  "check": "It plays an important role in improving soil structure, helping the soil retain moisture, and making certain nutrients more available to plants.",
+  "gap": 0.3
+ },
+ {
+  "n": 5,
+  "sp": "A",
+  "fa": "It can also support root development and increase beneficial biological activity in the soil.",
+  "check": "It can also support root development and increase beneficial biological activity in the soil.",
+  "gap": 0.35
+ },
+ {
+  "n": 6,
+  "sp": "A",
+  "fa": "Humic acid is commonly available in three forms: liquid, powder, and granules.",
+  "check": "Humic acid is commonly available in three forms: liquid, powder, and granules.",
+  "gap": 0.3
+ },
+ {
+  "n": 7,
+  "sp": "A",
+  "fa": "Each form has its own application method, so the right amount depends on the product concentration, plant type, and soil conditions.",
+  "check": "Each form has its own application method, so the right amount depends on the product concentration, plant type, and soil conditions.",
+  "gap": 0.35
+ },
+ {
+  "n": 8,
+  "sp": "A",
+  "fa": "[serious] But remember, humic acid is not a replacement for NPK fertilizers.",
+  "check": "But remember, humic acid is not a replacement for NPK fertilizers.",
+  "gap": 0.2
+ },
+ {
+  "n": 9,
+  "sp": "A",
+  "fa": "[warm] It works alongside them to create better conditions for plant growth.",
+  "check": "It works alongside them to create better conditions for plant growth.",
+  "gap": 0.35
+ },
+ {
+  "n": 10,
+  "sp": "A",
+  "fa": "[cheerful] So, healthy plants start with healthy soil!",
+  "check": "So, healthy plants start with healthy soil!",
+  "gap": 0.5
+ },
+ {
+  "n": 11,
+  "sp": "A",
+  "fa": "[warm] If you enjoy this kind of content, follow the Art of Agriculture channel.",
+  "check": "If you enjoy this kind of content, follow the Art of Agriculture channel.",
+  "gap": 0.3
+ }
+]
