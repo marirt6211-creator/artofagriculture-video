@@ -1,5 +1,5 @@
 # Title
-This Plant Can Feel Your Touch! 🌿 Mimosa, the Shy Plant #shorts
+This Plant Can Feel Your Touch! 🌿 #shorts
 
 # Description
 Touch one leaf and it folds shut in less than a second! 😮

@@ -665,3 +665,11 @@ export const V27: React.FC = () => (
     <Composition id="V27-Mimosa-Look" component={V27Video} durationInFrames={LOOK.length} fps={FPS} width={W} height={H} defaultProps={{ times: LOOK }} />
   </>
 );
+
+// thumbnail helper: the host alone on a transparent background
+const ThumbHost: React.FC<{ mood: Mood; r: string; l: string; t: number }> = ({ mood, r, l, t }) => (
+  <AbsoluteFill><RigFarmer x={400} y={1460} h={1400} t={t} talk={mood === "surprised" ? 0 : 0.6} mood={mood} left={[[0, l as never]]} right={[[0, r as never]]} /></AbsoluteFill>
+);
+export const V27Thumb: React.FC = () => (
+  <Composition id="V27-ThumbHost" component={ThumbHost} durationInFrames={1} fps={FPS} width={800} height={1480} defaultProps={{ mood: "surprised" as Mood, r: "open", l: "open", t: 0.3 }} />
+);
