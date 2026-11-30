@@ -1,0 +1,85 @@
+[
+ {
+  "n": 0,
+  "sp": "A",
+  "fa": "[excited] Hey friends! Wanna see something cool?",
+  "check": "Hey friends! Wanna see something cool?",
+  "gap": 0.3
+ },
+ {
+  "n": 1,
+  "sp": "A",
+  "fa": "[warm] This little plant is called Mimosa. People call it the shy plant.",
+  "check": "This little plant is called Mimosa. People call it the shy plant.",
+  "gap": 0.3
+ },
+ {
+  "n": 2,
+  "sp": "A",
+  "fa": "[whispers] Watch... I'll just touch it a tiny bit...",
+  "check": "Watch... I'll just touch it a tiny bit...",
+  "gap": 0.25
+ },
+ {
+  "n": 3,
+  "sp": "A",
+  "fa": "[amazed] See that? It folded its leaves in the blink of an eye! And the whole branch flopped down, like it fainted!",
+  "check": "See that? It folded its leaves in the blink of an eye! And the whole branch flopped down, like it fainted!",
+  "gap": 0.35
+ },
+ {
+  "n": 4,
+  "sp": "A",
+  "fa": "[curious] But wait... plants don't have muscles or nerves. So how does it move?",
+  "check": "But wait... plants don't have muscles or nerves. So how does it move?",
+  "gap": 0.4
+ },
+ {
+  "n": 5,
+  "sp": "A",
+  "fa": "[cheerful] If you've enjoyed it so far, hit like and subscribe so you don't miss the channel's next videos.",
+  "check": "If you've enjoyed it so far, hit like and subscribe so you don't miss the channel's next videos.",
+  "gap": 0.4
+ },
+ {
+  "n": 6,
+  "sp": "A",
+  "fa": "[excited] Okay, the secret is... water!",
+  "check": "Okay, the secret is... water!",
+  "gap": 0.3
+ },
+ {
+  "n": 7,
+  "sp": "A",
+  "fa": "[warm] At the bottom of each leaf there's a tiny joint, full of watery cells, like little balloons.",
+  "check": "At the bottom of each leaf there's a tiny joint, full of watery cells, like little balloons.",
+  "gap": 0.3
+ },
+ {
+  "n": 8,
+  "sp": "A",
+  "fa": "[excited] The moment you touch it, an electric signal races through the plant. The cells open their doors, the water rushes out, the balloons go flat, and... flop! The leaf drops.",
+  "check": "The moment you touch it, an electric signal races through the plant. The cells open their doors, the water rushes out, the balloons go flat, and... flop! The leaf drops.",
+  "gap": 0.35
+ },
+ {
+  "n": 9,
+  "sp": "A",
+  "fa": "[playful] So why does it do that? Probably to play dead! Bugs think it's all dried up and go find another plant.",
+  "check": "So why does it do that? Probably to play dead! Bugs think it's all dried up and go find another plant.",
+  "gap": 0.35
+ },
+ {
+  "n": 10,
+  "sp": "A",
+  "fa": "[amazed] But here's the coolest part: if it gets dropped again and again and nothing bad happens, it slowly learns not to panic. And it remembers for weeks!",
+  "check": "But here's the coolest part: if it gets dropped again and again and nothing bad happens, it slowly learns not to panic. And it remembers for weeks!",
+  "gap": 0.35
+ },
+ {
+  "n": 11,
+  "sp": "A",
+  "fa": "[warm] A plant that feels, gets scared, and remembers. Pretty amazing, right?",
+  "check": "A plant that feels, gets scared, and remembers. Pretty amazing, right?"
+ }
+]

@@ -1,0 +1,294 @@
+{
+ "clips": {
+  "mim": {
+   "file": "v27/footage/mim.mp4",
+   "kind": "video",
+   "w": 1920,
+   "h": 1080,
+   "dur": 36.87,
+   "fps": 29.97,
+   "in": 0,
+   "out": 37,
+   "audio": false,
+   "focus": [
+    0.469,
+    0.5
+   ],
+   "source": "pixabay",
+   "id": "9079",
+   "title": "plant, green, nature, movement, sheets, yard, botany, exterior, hand, mimosa pudica, mimosa",
+   "page": "https://pixabay.com/videos/id-9079/",
+   "author": "padrinan",
+   "year": null,
+   "licence": {
+    "code": "pixabay",
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "verdict": "free",
+    "attr": false,
+    "sa": false
+   },
+   "credit": "plant, green, nature, movement, sheets, yard, botany, exterior, hand, mimosa pudica, mimosa · padrinan · Pixabay · Pixabay Content License",
+   "shot": "s02"
+  },
+  "leaf": {
+   "file": "v27/footage/leaf.jpg",
+   "kind": "image",
+   "w": 1280,
+   "h": 854,
+   "focus": [
+    0.5,
+    0.421
+   ],
+   "source": "pixabay",
+   "id": "4460144",
+   "title": "mimosa, green, shameplant, tropical, leaf, leaves, sensitive, nature, plant, mimose, shy plant, shyplant, sensitive plant, sleepy plant, action plant, mimosa pudica, botanical, mimosa, mimosa, sensitive plant, mimosa pudica, mimosa pudica, mimosa pudica, mimosa pudica, mimosa pudica",
+   "page": "https://pixabay.com/photos/mimosa-green-shameplant-tropical-4460144/",
+   "author": "Nika_Akin",
+   "year": null,
+   "licence": {
+    "code": "pixabay",
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "verdict": "free",
+    "attr": false,
+    "sa": false
+   },
+   "credit": "mimosa, green, shameplant, tropical, leaf, leaves, sensitive, nature, plant, mimose, shy plant, shyplant, sensitive plant, sleepy plant, action plant, mimosa pudica, botanical, mimosa, mimosa, sensitive plant, mimosa pudica, mimosa pudica, mimosa pudica, mimosa pudica, mimosa pudica · Nika_Akin · Pixabay · Pixabay Content License",
+   "shot": "s03"
+  },
+  "flower": {
+   "file": "v27/footage/flower.jpg",
+   "kind": "image",
+   "w": 1280,
+   "h": 854,
+   "focus": [
+    0.541,
+    0.421
+   ],
+   "source": "pixabay",
+   "id": "4366056",
+   "title": "is a biennial plant, mimosa pudica, sensitive plant, beautiful flowers, nature, bloom, flower background, flower, flower wallpaper, sleepy plant, touch-me-not",
+   "page": "https://pixabay.com/photos/is-a-biennial-plant-mimosa-pudica-4366056/",
+   "author": "Rattakarn_",
+   "year": null,
+   "licence": {
+    "code": "pixabay",
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "verdict": "free",
+    "attr": false,
+    "sa": false
+   },
+   "credit": "is a biennial plant, mimosa pudica, sensitive plant, beautiful flowers, nature, bloom, flower background, flower, flower wallpaper, sleepy plant, touch-me-not · Rattakarn_ · Pixabay · Pixabay Content License",
+   "shot": "s12"
+  },
+  "handflower": {
+   "file": "v27/footage/handflower.jpg",
+   "kind": "image",
+   "w": 3000,
+   "h": 4500,
+   "focus": [
+    0.461,
+    0.422
+   ],
+   "source": "unsplash",
+   "id": "w2Z7aZuWYL4",
+   "title": "Close-up of a hand touching delicate pink mimosa flowers",
+   "page": "https://unsplash.com/photos/close-up-of-a-hand-touching-delicate-pink-mimosa-flowers-w2Z7aZuWYL4",
+   "author": "Winston Chen",
+   "year": 2025,
+   "licence": {
+    "code": "unsplash",
+    "name": "Unsplash License",
+    "url": "https://unsplash.com/license",
+    "verdict": "free",
+    "attr": false,
+    "sa": false
+   },
+   "credit": "Close-up of a hand touching delicate pink mimosa flowers · Winston Chen · Unsplash · Unsplash License",
+   "shot": "s12"
+  },
+  "pot": {
+   "file": "v27/footage/pot.jpg",
+   "kind": "image",
+   "w": 1280,
+   "h": 848,
+   "focus": [
+    0.344,
+    0.421
+   ],
+   "source": "pixabay",
+   "id": "1381959",
+   "title": "mimosa, plant, nature, little plants, mimosa pudica, young plant, bank",
+   "page": "https://pixabay.com/photos/mimosa-plant-little-plants-1381959/",
+   "author": "congerdesign",
+   "year": null,
+   "licence": {
+    "code": "pixabay",
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "verdict": "free",
+    "attr": false,
+    "sa": false
+   },
+   "credit": "mimosa, plant, nature, little plants, mimosa pudica, young plant, bank · congerdesign · Pixabay · Pixabay Content License",
+   "shot": "s11"
+  },
+  "hopper": {
+   "file": "v27/footage/hopper.mp4",
+   "kind": "video",
+   "w": 1920,
+   "h": 1080,
+   "dur": 21,
+   "fps": 50,
+   "in": 0,
+   "out": 21,
+   "audio": false,
+   "focus": [
+    0.552,
+    0.5
+   ],
+   "source": "pixabay",
+   "id": "211496",
+   "title": "grasshopper, insect, plant, green, leaves, tree, animal, wildlife, wild, nature",
+   "page": "https://pixabay.com/videos/id-211496/",
+   "author": "GjataErvin",
+   "year": null,
+   "licence": {
+    "code": "pixabay",
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "verdict": "free",
+    "attr": false,
+    "sa": false
+   },
+   "credit": "grasshopper, insect, plant, green, leaves, tree, animal, wildlife, wild, nature · GjataErvin · Pixabay · Pixabay Content License",
+   "shot": "s10"
+  },
+  "cater": {
+   "file": "v27/footage/cater.mp4",
+   "kind": "video",
+   "w": 1080,
+   "h": 1920,
+   "dur": 5,
+   "fps": 30,
+   "in": 0,
+   "out": 5,
+   "audio": false,
+   "focus": [
+    0.5,
+    0.444
+   ],
+   "source": "pixabay",
+   "id": "311592",
+   "title": "caterpillar, leaf, eating, macro, close-up, nature, insect, monarch caterpillar, wildlife, green background, striped caterpillar, biology, educational, outdoors, realistic, vertical background, 720x1920, mobile wallpaper, ai generated",
+   "page": "https://pixabay.com/videos/id-311592/",
+   "author": "Kali_msr040",
+   "year": null,
+   "licence": {
+    "code": "pixabay",
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "verdict": "free",
+    "attr": false,
+    "sa": false
+   },
+   "credit": "caterpillar, leaf, eating, macro, close-up, nature, insect, monarch caterpillar, wildlife, green background, striped caterpillar, biology, educational, outdoors, realistic, vertical background, 720x1920, mobile wallpaper, ai generated · Kali_msr040 · Pixabay · Pixabay Content License",
+   "shot": "s10"
+  },
+  "drop": {
+   "file": "v27/footage/drop.mp4",
+   "kind": "video",
+   "w": 1920,
+   "h": 1080,
+   "dur": 16.016,
+   "fps": 59.94,
+   "in": 0,
+   "out": 16,
+   "audio": false,
+   "focus": [
+    0.406,
+    0.5
+   ],
+   "source": "pixabay",
+   "id": "120005",
+   "title": "leaf, rushes, vegetation, water drop, rain, motion, droplet, rainy day",
+   "page": "https://pixabay.com/videos/id-120005/",
+   "author": "MabelAmber",
+   "year": null,
+   "licence": {
+    "code": "pixabay",
+    "name": "Pixabay Content License",
+    "url": "https://pixabay.com/service/license-summary/",
+    "verdict": "free",
+    "attr": false,
+    "sa": false
+   },
+   "credit": "leaf, rushes, vegetation, water drop, rain, motion, droplet, rainy day · MabelAmber · Pixabay · Pixabay Content License",
+   "shot": "s07"
+  }
+ },
+ "shots": {
+  "s01": {
+   "t0": 0.2,
+   "t1": 2.443,
+   "text": "Hey friends! Wanna see something cool?"
+  },
+  "s02": {
+   "t0": 2.743,
+   "t1": 6.957,
+   "text": "This little plant is called Mimosa. People call it the shy plant."
+  },
+  "s03": {
+   "t0": 7.257,
+   "t1": 10.379,
+   "text": "Watch... I'll just touch it a tiny bit..."
+  },
+  "s04": {
+   "t0": 10.629,
+   "t1": 17.015,
+   "text": "See that? It folded its leaves in the blink of an eye! And the whole branch flopped down, like it fainted!"
+  },
+  "s05": {
+   "t0": 17.365,
+   "t1": 22.087,
+   "text": "But wait... plants don't have muscles or nerves. So how does it move?"
+  },
+  "s06": {
+   "t0": 22.487,
+   "t1": 27.294,
+   "text": "If you've enjoyed it so far, hit like and subscribe so you don't miss the channel's next videos."
+  },
+  "s07": {
+   "t0": 27.694,
+   "t1": 30.38,
+   "text": "Okay, the secret is... water!"
+  },
+  "s08": {
+   "t0": 30.68,
+   "t1": 36.195,
+   "text": "At the bottom of each leaf there's a tiny joint, full of watery cells, like little balloons."
+  },
+  "s09": {
+   "t0": 36.495,
+   "t1": 45.675,
+   "text": "The moment you touch it, an electric signal races through the plant. The cells open their doors, the water rushes out, the balloons go flat, and... flop! The leaf drops."
+  },
+  "s10": {
+   "t0": 46.025,
+   "t1": 52.185,
+   "text": "So why does it do that? Probably to play dead! Bugs think it's all dried up and go find another plant."
+  },
+  "s11": {
+   "t0": 52.535,
+   "t1": 61.511,
+   "text": "But here's the coolest part: if it gets dropped again and again and nothing bad happens, it slowly learns not to panic. And it remembers for weeks!"
+  },
+  "s12": {
+   "t0": 61.861,
+   "t1": 66.876,
+   "text": "A plant that feels, gets scared, and remembers. Pretty amazing, right?"
+  }
+ }
+}
